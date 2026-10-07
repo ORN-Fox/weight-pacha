@@ -1,4 +1,4 @@
-import { Component, inject, OnDestroy } from '@angular/core';
+import { Component, inject, OnDestroy, ChangeDetectionStrategy } from '@angular/core';
 import { MatDialog } from '@angular/material/dialog';
 import { CalendarOptions, EventClickArg, ViewMountArg } from '@fullcalendar/core';
 import { TranslateService } from '@ngx-translate/core';
@@ -28,6 +28,7 @@ import { CalendarEventDialogComponent, CalendarEventDialogData } from './calenda
   selector: 'app-calendar',
   templateUrl: './calendar.component.html',
   styleUrl: './calendar.component.scss',
+  changeDetection: ChangeDetectionStrategy.Eager,
   standalone: false
 })
 export class CalendarComponent implements OnDestroy {

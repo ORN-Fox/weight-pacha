@@ -1,4 +1,4 @@
-import { Component, inject, OnDestroy, OnInit } from '@angular/core';
+import { Component, inject, OnDestroy, OnInit, ChangeDetectionStrategy } from '@angular/core';
 import { FormBuilder, FormGroup, Validators } from '@angular/forms';
 import { MAT_DIALOG_DATA, MatDialogRef } from '@angular/material/dialog';
 import { TranslateService } from '@ngx-translate/core';
@@ -33,6 +33,7 @@ enum CalendarEventDatePickerInput {
   selector: 'app-calendar-event-dialog',
   templateUrl: './calendar-event-dialog.component.html',
   styleUrl: './calendar-event-dialog.component.scss',
+  changeDetection: ChangeDetectionStrategy.Eager,
   standalone: false
 })
 export class CalendarEventDialogComponent implements OnInit, OnDestroy {

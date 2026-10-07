@@ -1,4 +1,4 @@
-import { Component, inject, OnDestroy } from '@angular/core';
+import { Component, inject, OnDestroy, ChangeDetectionStrategy } from '@angular/core';
 import { MatDialog } from '@angular/material/dialog';
 import { TranslateService } from '@ngx-translate/core';
 import { catchError, Subscription, tap, throwError } from 'rxjs';
@@ -23,6 +23,7 @@ import { WormableDialogComponent } from './wormable-dialog/wormable-dialog.compo
   selector: 'app-wormables',
   templateUrl: './wormables.component.html',
   styleUrl: './wormables.component.scss',
+  changeDetection: ChangeDetectionStrategy.Eager,
   standalone: false
 })
 export class WormablesComponent implements OnDestroy {

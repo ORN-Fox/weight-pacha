@@ -1,4 +1,4 @@
-import { AfterViewInit, Component, inject, OnDestroy } from '@angular/core';
+import { AfterViewInit, Component, inject, OnDestroy, ChangeDetectionStrategy } from '@angular/core';
 import { AbstractControl, FormBuilder, FormGroup, ValidatorFn, Validators } from '@angular/forms';
 import { TranslateService } from '@ngx-translate/core';
 import { catchError, tap } from 'rxjs/operators';
@@ -36,6 +36,7 @@ interface IWeightChartDataSetPoint extends IChartDataSetPoint {
   selector: 'app-weight-monitoring',
   templateUrl: './weight-monitoring.component.html',
   styleUrls: ['./weight-monitoring.component.scss'],
+  changeDetection: ChangeDetectionStrategy.Eager,
   standalone: false
 })
 export class WeightMonitoringComponent implements AfterViewInit, OnDestroy {

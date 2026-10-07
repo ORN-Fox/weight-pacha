@@ -1,4 +1,4 @@
-import { Component, inject, OnDestroy, OnInit } from '@angular/core';
+import { Component, inject, OnDestroy, OnInit, ChangeDetectionStrategy } from '@angular/core';
 import { FormBuilder, FormGroup, Validators } from '@angular/forms';
 import { MAT_DIALOG_DATA, MatDialogRef } from '@angular/material/dialog';
 import { TranslateService } from '@ngx-translate/core';
@@ -30,6 +30,7 @@ enum InvoiceDatePickerInput {
   selector: 'app-invoice-dialog',
   templateUrl: './invoice-dialog.component.html',
   styleUrl: './invoice-dialog.component.scss',
+  changeDetection: ChangeDetectionStrategy.Eager,
   standalone: false
 })
 export class InvoiceDialogComponent implements OnInit, OnDestroy {

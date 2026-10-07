@@ -1,4 +1,4 @@
-import { Component, inject, OnDestroy } from '@angular/core';
+import { Component, inject, OnDestroy, ChangeDetectionStrategy } from '@angular/core';
 import { MatDialog } from '@angular/material/dialog';
 import { TranslateService } from '@ngx-translate/core';
 import { Subscription, throwError } from 'rxjs';
@@ -25,6 +25,7 @@ import { VaccineDialogComponent } from './vaccine-dialog/vaccine-dialog.componen
   selector: 'app-vaccines',
   templateUrl: './vaccines.component.html',
   styleUrl: './vaccines.component.scss',
+  changeDetection: ChangeDetectionStrategy.Eager,
   standalone: false
 })
 export class VaccinesComponent implements OnDestroy {

@@ -1,5 +1,5 @@
 import { APP_INITIALIZER, NgModule } from '@angular/core';
-import { HttpClient, provideHttpClient, withInterceptors, withInterceptorsFromDi } from '@angular/common/http';
+import { HttpClient, provideHttpClient, withInterceptors, withInterceptorsFromDi, withXhr } from '@angular/common/http';
 import { FormsModule, ReactiveFormsModule } from '@angular/forms';
 import { BrowserModule } from '@angular/platform-browser';
 import { MatDialogModule } from '@angular/material/dialog';
@@ -123,7 +123,7 @@ function initializeAppFactory(
         AppRoutingModule
     ],
     providers: [
-        provideHttpClient(
+        provideHttpClient(withXhr(), 
             withInterceptors([
                 ngxAuthInterceptor,
             ]),

@@ -1,4 +1,4 @@
-import { Component, Input, OnInit } from '@angular/core';
+import { Component, Input, OnInit, ChangeDetectionStrategy } from '@angular/core';
 
 import { PetType } from '../../enums/pet-type/pet-type.enum';
 
@@ -8,6 +8,7 @@ import { PetRecord } from '../../models/pet-record/pet-record.model';
   selector: 'app-no-vaccine-rage-alert',
   templateUrl: './no-vaccine-rage-alert.component.html',
   styleUrl: './no-vaccine-rage-alert.component.scss',
+  changeDetection: ChangeDetectionStrategy.Eager,
   standalone: false
 })
 export class NoVaccineRageAlertComponent implements OnInit {

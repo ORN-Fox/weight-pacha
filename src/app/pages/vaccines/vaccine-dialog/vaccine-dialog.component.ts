@@ -1,4 +1,4 @@
-import { Component, inject, OnDestroy, OnInit } from '@angular/core';
+import { Component, inject, OnDestroy, OnInit, ChangeDetectionStrategy } from '@angular/core';
 import { AbstractControl, FormBuilder, FormGroup, ValidatorFn, Validators } from '@angular/forms';
 import { MAT_DIALOG_DATA, MatDialogRef } from '@angular/material/dialog';
 import { TranslateService } from '@ngx-translate/core';
@@ -33,6 +33,7 @@ enum VaccineDatePickerInput {
   selector: 'app-vaccine-dialog',
   templateUrl: './vaccine-dialog.component.html',
   styleUrl: './vaccine-dialog.component.scss',
+  changeDetection: ChangeDetectionStrategy.Eager,
   standalone: false
 })
 export class VaccineDialogComponent implements OnInit, OnDestroy {

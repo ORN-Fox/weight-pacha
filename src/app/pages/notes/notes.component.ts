@@ -1,4 +1,4 @@
-import { Component, inject, OnDestroy } from '@angular/core';
+import { Component, inject, OnDestroy, ChangeDetectionStrategy } from '@angular/core';
 import { FormBuilder, FormGroup, Validators } from '@angular/forms';
 import { Router } from '@angular/router';
 import { TranslateService } from '@ngx-translate/core';
@@ -19,6 +19,7 @@ import { ISerializedNote, Note } from 'src/app/core/models/note/note.model';
   selector: 'app-notes',
   templateUrl: './notes.component.html',
   styleUrl: './notes.component.scss',
+  changeDetection: ChangeDetectionStrategy.Eager,
   standalone: false
 })
 export class NotesComponent implements OnDestroy {

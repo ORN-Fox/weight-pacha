@@ -1,4 +1,4 @@
-import { AfterViewInit, Component, inject, OnDestroy } from '@angular/core';
+import { AfterViewInit, Component, inject, OnDestroy, ChangeDetectionStrategy } from '@angular/core';
 import { MatDialog } from '@angular/material/dialog';
 import { TranslateService } from '@ngx-translate/core';
 import { cloneDeep } from 'lodash';
@@ -35,6 +35,7 @@ export interface ITotalInvoicedPerYear {
   selector: 'app-invoices',
   templateUrl: './invoices.component.html',
   styleUrl: './invoices.component.scss',
+  changeDetection: ChangeDetectionStrategy.Eager,
   standalone: false
 })
 export class InvoicesComponent implements AfterViewInit, OnDestroy {

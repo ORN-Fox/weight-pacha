@@ -1,5 +1,5 @@
 import { TestBed } from '@angular/core/testing';
-import { provideHttpClient } from '@angular/common/http';
+import { provideHttpClient, withXhr } from '@angular/common/http';
 import { provideHttpClientTesting } from '@angular/common/http/testing';
 import { RouterTestingModule } from '@angular/router/testing';
 import { TranslateModule, TranslateService } from '@ngx-translate/core';
@@ -24,7 +24,7 @@ describe('AppComponent', () => {
       TranslateService,
       SettingsService,
       LocalStorageService,
-      provideHttpClient(),
+      provideHttpClient(withXhr()),
       provideHttpClientTesting()
     ]
   }));

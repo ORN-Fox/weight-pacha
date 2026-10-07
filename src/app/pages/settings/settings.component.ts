@@ -1,4 +1,4 @@
-import { Component, inject } from '@angular/core';
+import { Component, inject, ChangeDetectionStrategy } from '@angular/core';
 import { TranslateService } from '@ngx-translate/core';
 import flatpickr from 'flatpickr';
 import { english } from "flatpickr/dist/l10n/default.js"
@@ -15,6 +15,7 @@ import { UserSettings } from 'src/app/core/models/user-settings/user-settings.mo
   selector: 'app-settings',
   templateUrl: './settings.component.html',
   styleUrl: './settings.component.scss',
+  changeDetection: ChangeDetectionStrategy.Eager,
   standalone: false
 })
 export class SettingsComponent {

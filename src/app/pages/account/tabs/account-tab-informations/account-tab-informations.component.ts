@@ -1,4 +1,4 @@
-import { Component, inject, OnDestroy } from '@angular/core';
+import { Component, inject, OnDestroy, ChangeDetectionStrategy } from '@angular/core';
 import { catchError, Subscription, tap, throwError } from 'rxjs';
 
 import { ApiService } from 'src/app/core/services/api/api.service';
@@ -14,6 +14,7 @@ import { User } from 'src/app/core/models/user/user.model';
   selector: 'app-account-tab-informations',
   templateUrl: './account-tab-informations.component.html',
   styleUrl: './account-tab-informations.component.scss',
+  changeDetection: ChangeDetectionStrategy.Eager,
   standalone: false
 })
 export class AccountTabInformationsComponent implements OnDestroy {
