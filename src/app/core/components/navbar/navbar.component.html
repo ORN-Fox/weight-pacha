@@ -40,7 +40,7 @@
                             @for (petRecord of petRecords; track petRecord.id) {
                                 <a class="navbar-item" [ngClass]="{'is-active': petRecord.id == selectedPetRecord.id}"
                                     (click)="selectPetRecord(petRecord)">
-                                    <img [src]="'/assets/images/animals/' + petRecord.getSpecieIcon() + '.png'" alt="">
+                                    <img [src]="'/assets/images/animals/' + petRecord?.getSpecieIcon() + '.png'" alt="">
                                     {{ petRecord.firstName }}
 
                                     <button type="button" class="button btn-star" [ngClass]="{'is-active': petRecord.id == favoritePetRecordId}" (click)="toggleFavoritePetRecord($event, petRecord)">
