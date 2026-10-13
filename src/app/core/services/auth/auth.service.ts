@@ -68,8 +68,9 @@ export class AuthService implements NgxAuthService {
         }
 
         this.apiService.put<ISerializedPetRecord>(`/pet-record/${petRecord.id}`, petRecord.serializeForSave()).pipe(
-            tap(async (updatedPetRecord) => {
-                console.log('updatedPetRecord', updatedPetRecord)
+            tap(async (updatedPetRecordJson) => {
+                let updatedPetRecord = new PetRecord();
+                updatedPetRecord.deserilizeFromSave(updatedPetRecordJson);
                 this.selectedPetRecordSubject.next(updatedPetRecord);
             }),
             catchError((error) => {
