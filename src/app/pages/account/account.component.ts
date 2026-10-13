@@ -2,7 +2,7 @@ import { Component, inject, OnDestroy, ChangeDetectionStrategy } from '@angular/
 import { TranslateService } from '@ngx-translate/core';
 import { Subscription } from 'rxjs';
 
-import { AuthService } from 'src/app/core/services/auth/auth.service';
+import { AuthService } from '@core/services/auth/auth.service';
 
 interface ITabConfig {
   id: string;

@@ -5,13 +5,13 @@ import { FormsModule, ReactiveFormsModule, FormBuilder } from '@angular/forms';
 import { NgxPaginationModule } from 'ngx-pagination';
 import { TranslateModule } from '@ngx-translate/core';
 
-import { AuthService } from 'src/app/core/services/auth/auth.service';
+import { AuthService } from '@core/services/auth/auth.service';
 
-import { ActionButtonComponent } from 'src/app/core/components/action-button/action-button.component';
-import { FormErrorComponent } from 'src/app/core/components/form-error/form-error.component';
-import { NoVaccineRageAlertComponent } from 'src/app/core/components/no-vaccine-rage-alert/no-vaccine-rage-alert.component';
-import { PageTitleComponent } from 'src/app/core/components/page-title/page-title.component';
-import { PaginationComponent } from 'src/app/core/components/pagination/pagination.component';
+import { ActionButtonComponent } from '@core/components/action-button/action-button.component';
+import { FormErrorComponent } from '@core/components/form-error/form-error.component';
+import { NoVaccineRageAlertComponent } from '@core/components/no-vaccine-rage-alert/no-vaccine-rage-alert.component';
+import { PageTitleComponent } from '@core/components/page-title/page-title.component';
+import { PaginationComponent } from '@core/components/pagination/pagination.component';
 
 import { InformationsComponent } from './informations.component';
 

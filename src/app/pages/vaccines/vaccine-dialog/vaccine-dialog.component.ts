@@ -6,18 +6,18 @@ import { catchError, Subscription, tap, throwError } from 'rxjs';
 import flatpickr from 'flatpickr';
 import moment from 'moment';
 
-import { ApiService } from 'src/app/core/services/api/api.service';
-import { AuthService } from 'src/app/core/services/auth/auth.service';
-import { SettingsService } from 'src/app/core/services/settings/settings.service';
-import { ToastService } from 'src/app/core/services/toast/toast.service';
+import { ApiService } from '@core/services/api/api.service';
+import { AuthService } from '@core/services/auth/auth.service';
+import { SettingsService } from '@core/services/settings/settings.service';
+import { ToastService } from '@core/services/toast/toast.service';
 
-import { DialogAction } from 'src/app/core/enums/dialog-action/dialog.action.enum';
+import { DialogAction } from '@core/enums/dialog-action/dialog.action.enum';
 
-import { IInputElementWithFlatpickr } from 'src/app/core/interfaces/IInputElementWithFlatpickr';
+import { IInputElementWithFlatpickr } from '@core/interfaces/IInputElementWithFlatpickr';
 
-import { reminderDateValidator } from 'src/app/core/validators/same-or-before-reminder-date-error.validator';
+import { reminderDateValidator } from '@core/validators/same-or-before-reminder-date-error.validator';
 
-import { Vaccine } from 'src/app/core/models/vaccine/vaccine.model';
+import { Vaccine } from '@core/models/vaccine/vaccine.model';
 
 export interface VaccineDialogData {
   action: DialogAction;

@@ -4,9 +4,9 @@ import { provideHttpClientTesting } from '@angular/common/http/testing';
 import { FullCalendarModule } from '@fullcalendar/angular';
 import { TranslateModule } from '@ngx-translate/core';
 
-import { AuthService } from 'src/app/core/services/auth/auth.service';
+import { AuthService } from '@core/services/auth/auth.service';
 
-import { PageTitleComponent } from 'src/app/core/components/page-title/page-title.component';
+import { PageTitleComponent } from '@core/components/page-title/page-title.component';
 
 import { CalendarComponent } from './calendar.component';
 

@@ -5,7 +5,8 @@
     "outDir": "./spec",
     "types": [
       "jasmine"
-    ]
+    ],
+    "rootDir": "./src"
   },
   "include": [
     "src/**/*.spec.ts",

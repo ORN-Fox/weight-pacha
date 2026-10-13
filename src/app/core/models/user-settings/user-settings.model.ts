@@ -1,4 +1,4 @@
-import { ISerializeModel, SerializeModel } from "../serialize.model";
+import { ISerializeModel, SerializeModel } from "@core/models/serialize.model";
 
 export interface ISerializedUserSettings extends ISerializeModel {
     locale: string;

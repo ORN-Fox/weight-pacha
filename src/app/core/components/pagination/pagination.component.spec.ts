@@ -6,7 +6,7 @@ import { provideHttpClientTesting } from '@angular/common/http/testing';
 import { TranslateModule } from '@ngx-translate/core';
 
 import { PaginationComponent } from './pagination.component';
-import { AuthService } from '../../services/auth/auth.service';
+import { AuthService } from '@core/services/auth/auth.service';
 
 describe('PaginationComponent', () => {
   let component: PaginationComponent;

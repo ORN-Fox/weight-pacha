@@ -1,6 +1,6 @@
 import moment from "moment";
 
-import { DateService } from '../services/date/date.service';
+import { DateService } from '@core/services/date/date.service';
 
 export interface ISerializeModel {
     id: string;

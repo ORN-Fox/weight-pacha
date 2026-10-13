@@ -6,11 +6,11 @@ import flatpickr from 'flatpickr';
 import { english } from "flatpickr/dist/l10n/default.js"
 import { French } from "flatpickr/dist/l10n/fr.js";
 
-import { AuthService } from '../../services/auth/auth.service';
-import { SettingsService } from '../../services/settings/settings.service';
+import { AuthService } from '@core/services/auth/auth.service';
+import { SettingsService } from '@core/services/settings/settings.service';
 
-import { PetRecord } from '../../models/pet-record/pet-record.model';
-import { User } from '../../models/user/user.model';
+import { PetRecord } from '@core/models/pet-record/pet-record.model';
+import { User } from '@core/models/user/user.model';
 
 @Component({
   selector: 'app-navbar',

@@ -11,21 +11,21 @@ import flatpickr from 'flatpickr';
 import { Instance } from 'flatpickr/dist/types/instance';
 import moment from 'moment';
 
-import { ApiService } from 'src/app/core/services/api/api.service';
-import { AuthService } from 'src/app/core/services/auth/auth.service';
-import { DateService } from 'src/app/core/services/date/date.service';
-import { LocalStorageService } from 'src/app/core/services/local-storage/local-storage.service';
-import { ToastService } from 'src/app/core/services/toast/toast.service';
-import { SerializerService } from 'src/app/core/services/serializer/serializer.service';
-import { SettingsService } from 'src/app/core/services/settings/settings.service';
+import { ApiService } from '@core/services/api/api.service';
+import { AuthService } from '@core/services/auth/auth.service';
+import { DateService } from '@core/services/date/date.service';
+import { LocalStorageService } from '@core/services/local-storage/local-storage.service';
+import { ToastService } from '@core/services/toast/toast.service';
+import { SerializerService } from '@core/services/serializer/serializer.service';
+import { SettingsService } from '@core/services/settings/settings.service';
 
-import { UnitType } from 'src/app/core/enums/unit-type/unit-type.enum';
+import { UnitType } from '@core/enums/unit-type/unit-type.enum';
 
-import { IChartDataSetPoint } from 'src/app/core/interfaces/IChartDataSetPoint';
-import { IInputElementWithFlatpickr } from 'src/app/core/interfaces/IInputElementWithFlatpickr';
+import { IChartDataSetPoint } from '@core/interfaces/IChartDataSetPoint';
+import { IInputElementWithFlatpickr } from '@core/interfaces/IInputElementWithFlatpickr';
 
-import { ISerializedMeasure, Measure } from 'src/app/core/models/measure/measure.model';
-import { PetRecord } from 'src/app/core/models/pet-record/pet-record.model';
+import { ISerializedMeasure, Measure } from '@core/models/measure/measure.model';
+import { PetRecord } from '@core/models/pet-record/pet-record.model';
 
 interface IWeightChartDataSetPoint extends IChartDataSetPoint {
   x: moment.Moment,

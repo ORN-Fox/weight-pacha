@@ -3,7 +3,7 @@ import { provideHttpClient, withXhr } from '@angular/common/http';
 import { provideHttpClientTesting } from '@angular/common/http/testing';
 import { TranslateModule, TranslateService } from '@ngx-translate/core';
 
-import { Measure } from '../../models/measure/measure.model';
+import { Measure } from '@core/models/measure/measure.model';
 
 import { MeasureComponent } from './measure.component';
 

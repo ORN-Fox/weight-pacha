@@ -4,12 +4,12 @@ import { provideHttpClientTesting } from '@angular/common/http/testing';
 import { TranslateModule } from '@ngx-translate/core';
 import { ReactiveFormsModule, FormsModule } from '@angular/forms';
 
-import { ActionButtonComponent } from 'src/app/core/components/action-button/action-button.component';
-import { PageTitleComponent } from 'src/app/core/components/page-title/page-title.component';
+import { ActionButtonComponent } from '@core/components/action-button/action-button.component';
+import { PageTitleComponent } from '@core/components/page-title/page-title.component';
 
 import { AccountComponent } from './account.component';
-import { AccountTabInformationsComponent } from './tabs/account-tab-informations/account-tab-informations.component';
-import { AccountTabSecurityComponent } from './tabs/account-tab-security/account-tab-security.component';
+import { AccountTabInformationsComponent } from '@pages/account/tabs/account-tab-informations/account-tab-informations.component';
+import { AccountTabSecurityComponent } from '@pages/account/tabs/account-tab-security/account-tab-security.component';
 
 describe('AccountComponent', () => {
   let component: AccountComponent;

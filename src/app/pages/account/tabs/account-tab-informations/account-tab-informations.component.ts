@@ -1,14 +1,14 @@
 import { Component, inject, OnDestroy, ChangeDetectionStrategy } from '@angular/core';
 import { catchError, Subscription, tap, throwError } from 'rxjs';
 
-import { ApiService } from 'src/app/core/services/api/api.service';
-import { AuthService } from 'src/app/core/services/auth/auth.service';
-import { SettingsService } from 'src/app/core/services/settings/settings.service';
-import { ToastService } from 'src/app/core/services/toast/toast.service';
+import { ApiService } from '@core/services/api/api.service';
+import { AuthService } from '@core/services/auth/auth.service';
+import { SettingsService } from '@core/services/settings/settings.service';
+import { ToastService } from '@core/services/toast/toast.service';
 import { TranslateService } from '@ngx-translate/core';
 
-import { PetRecord } from 'src/app/core/models/pet-record/pet-record.model';
-import { User } from 'src/app/core/models/user/user.model';
+import { PetRecord } from '@core/models/pet-record/pet-record.model';
+import { User } from '@core/models/user/user.model';
 
 @Component({
   selector: 'app-account-tab-informations',

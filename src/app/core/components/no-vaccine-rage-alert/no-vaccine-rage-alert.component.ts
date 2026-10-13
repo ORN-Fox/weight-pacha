@@ -1,8 +1,8 @@
 import { Component, Input, OnInit, ChangeDetectionStrategy } from '@angular/core';
 
-import { PetType } from '../../enums/pet-type/pet-type.enum';
+import { PetType } from '@core/enums/pet-type/pet-type.enum';
 
-import { PetRecord } from '../../models/pet-record/pet-record.model';
+import { PetRecord } from '@core/models/pet-record/pet-record.model';
 
 @Component({
   selector: 'app-no-vaccine-rage-alert',

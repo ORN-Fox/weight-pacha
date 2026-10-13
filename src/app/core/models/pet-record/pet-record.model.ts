@@ -1,11 +1,11 @@
 import moment from "moment";
 
-import { DateService } from "../../services/date/date.service";
+import { DateService } from "@core/services/date/date.service";
 
-import { PetSex } from "../../enums/pet-sex/pet-sex.enum";
-import { PetType } from "../../enums/pet-type/pet-type.enum";
+import { PetSex } from "@core/enums/pet-sex/pet-sex.enum";
+import { PetType } from "@core/enums/pet-type/pet-type.enum";
 
-import { ISerializeModel, SerializeModel } from "../serialize.model";
+import { ISerializeModel, SerializeModel } from "@core/models/serialize.model";
 
 export interface ISerializedPetRecord extends ISerializeModel {
     firstName: string;

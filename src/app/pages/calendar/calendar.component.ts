@@ -11,18 +11,18 @@ import interactionPlugin, { DateClickArg } from '@fullcalendar/interaction';
 import listPlugin from '@fullcalendar/list';
 import moment from 'moment';
 
-import { ApiService } from 'src/app/core/services/api/api.service';
-import { AuthService } from 'src/app/core/services/auth/auth.service';
-import { LocalStorageService } from 'src/app/core/services/local-storage/local-storage.service';
-import { SerializerService } from 'src/app/core/services/serializer/serializer.service';
-import { SettingsService } from 'src/app/core/services/settings/settings.service';
-import { ToastService } from 'src/app/core/services/toast/toast.service';
+import { ApiService } from '@core/services/api/api.service';
+import { AuthService } from '@core/services/auth/auth.service';
+import { LocalStorageService } from '@core/services/local-storage/local-storage.service';
+import { SerializerService } from '@core/services/serializer/serializer.service';
+import { SettingsService } from '@core/services/settings/settings.service';
+import { ToastService } from '@core/services/toast/toast.service';
 
-import { DialogAction } from 'src/app/core/enums/dialog-action/dialog.action.enum';
+import { DialogAction } from '@core/enums/dialog-action/dialog.action.enum';
 
-import { CalendarEvent, CalendarEventSource, IFullCalendarEventModel, ISerializedCalendarEvent } from 'src/app/core/models/calendar-event/calendar-event.model';
+import { CalendarEvent, CalendarEventSource, IFullCalendarEventModel, ISerializedCalendarEvent } from '@core/models/calendar-event/calendar-event.model';
 
-import { CalendarEventDialogComponent, CalendarEventDialogData } from './calendar-event-dialog/calendar-event-dialog.component';
+import { CalendarEventDialogComponent, CalendarEventDialogData } from '@pages/calendar/calendar-event-dialog/calendar-event-dialog.component';
 
 @Component({
   selector: 'app-calendar',

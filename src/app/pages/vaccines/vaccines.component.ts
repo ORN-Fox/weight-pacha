@@ -6,20 +6,20 @@ import { cloneDeep } from 'lodash';
 import { catchError, tap } from 'rxjs/operators';
 import moment from 'moment';
 
-import { ApiService } from 'src/app/core/services/api/api.service';
-import { AuthService } from 'src/app/core/services/auth/auth.service';
-import { ToastService } from 'src/app/core/services/toast/toast.service';
-import { SerializerService } from 'src/app/core/services/serializer/serializer.service';
-import { SettingsService } from 'src/app/core/services/settings/settings.service';
+import { ApiService } from '@core/services/api/api.service';
+import { AuthService } from '@core/services/auth/auth.service';
+import { ToastService } from '@core/services/toast/toast.service';
+import { SerializerService } from '@core/services/serializer/serializer.service';
+import { SettingsService } from '@core/services/settings/settings.service';
 
-import { DialogAction } from 'src/app/core/enums/dialog-action/dialog.action.enum';
+import { DialogAction } from '@core/enums/dialog-action/dialog.action.enum';
 
-import { ITableHeader } from 'src/app/core/interfaces/ITableHeader';
+import { ITableHeader } from '@core/interfaces/ITableHeader';
 
-import { PetRecord } from 'src/app/core/models/pet-record/pet-record.model';
-import { ISerializedVaccine, Vaccine } from 'src/app/core/models/vaccine/vaccine.model';
+import { PetRecord } from '@core/models/pet-record/pet-record.model';
+import { ISerializedVaccine, Vaccine } from '@core/models/vaccine/vaccine.model';
 
-import { VaccineDialogComponent } from './vaccine-dialog/vaccine-dialog.component';
+import { VaccineDialogComponent } from '@pages/vaccines/vaccine-dialog/vaccine-dialog.component';
 
 @Component({
   selector: 'app-vaccines',

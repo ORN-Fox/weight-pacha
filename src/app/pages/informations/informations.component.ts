@@ -7,17 +7,17 @@ import { Subscription, throwError } from 'rxjs';
 import flatpickr from 'flatpickr';
 import moment from 'moment';
 
-import { ApiService } from 'src/app/core/services/api/api.service';
-import { AuthService } from 'src/app/core/services/auth/auth.service';
-import { LocalStorageService } from 'src/app/core/services/local-storage/local-storage.service';
-import { ToastService } from 'src/app/core/services/toast/toast.service';
-import { SettingsService } from 'src/app/core/services/settings/settings.service';
+import { ApiService } from '@core/services/api/api.service';
+import { AuthService } from '@core/services/auth/auth.service';
+import { LocalStorageService } from '@core/services/local-storage/local-storage.service';
+import { ToastService } from '@core/services/toast/toast.service';
+import { SettingsService } from '@core/services/settings/settings.service';
 
-import { PetType } from 'src/app/core/enums/pet-type/pet-type.enum';
+import { PetType } from '@core/enums/pet-type/pet-type.enum';
 
-import { IInputElementWithFlatpickr } from 'src/app/core/interfaces/IInputElementWithFlatpickr';
+import { IInputElementWithFlatpickr } from '@core/interfaces/IInputElementWithFlatpickr';
 
-import { ISerializedPetRecord, PetRecord } from 'src/app/core/models/pet-record/pet-record.model';
+import { ISerializedPetRecord, PetRecord } from '@core/models/pet-record/pet-record.model';
 
 interface ISpecie {
   key: string;

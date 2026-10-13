@@ -7,14 +7,14 @@ import { BehaviorSubject, of, throwError } from 'rxjs';
 import { catchError, map, tap } from 'rxjs/operators';
 import { jwtDecode } from "jwt-decode";
 
-import { ApiService } from '../api/api.service';
-import { SettingsService } from '../settings/settings.service';
-import { ToastService } from '../toast/toast.service';
-import { TokenStorageService } from '../token-storage/token-storage.service';
+import { ApiService } from '@core/services/api/api.service';
+import { SettingsService } from '@core/services/settings/settings.service';
+import { ToastService } from '@core/services/toast/toast.service';
+import { TokenStorageService } from '@core/services/token-storage/token-storage.service';
 
-import { ISerializedPetRecord, PetRecord } from '../../models/pet-record/pet-record.model';
-import { ISerializedUser, User } from '../../models/user/user.model';
-import { UserSettings } from '../../models/user-settings/user-settings.model';
+import { ISerializedPetRecord, PetRecord } from '@core/models/pet-record/pet-record.model';
+import { ISerializedUser, User } from '@core/models/user/user.model';
+import { UserSettings } from '@core/models/user-settings/user-settings.model';
 
 interface AuthUserAccessData {
     accessToken: string;

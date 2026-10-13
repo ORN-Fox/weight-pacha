@@ -5,8 +5,8 @@ import { FormsModule } from '@angular/forms';
 import { NgxPaginationModule } from 'ngx-pagination';
 import { TranslateModule } from '@ngx-translate/core';
 
-import { PageTitleComponent } from 'src/app/core/components/page-title/page-title.component';
-import { PaginationComponent } from 'src/app/core/components/pagination/pagination.component';
+import { PageTitleComponent } from '@core/components/page-title/page-title.component';
+import { PaginationComponent } from '@core/components/pagination/pagination.component';
 
 import { WormablesComponent } from './wormables.component';
 

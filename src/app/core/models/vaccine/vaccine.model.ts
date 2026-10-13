@@ -1,8 +1,8 @@
 import moment from "moment";
 
-import { DateService } from '../../services/date/date.service';
+import { DateService } from '@core/services/date/date.service';
 
-import { ISerializeModel, SerializeModel } from '../serialize.model';
+import { ISerializeModel, SerializeModel } from '@core/models/serialize.model';
 
 export interface ISerializedVaccine extends ISerializeModel {
     name: string;

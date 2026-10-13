@@ -5,21 +5,21 @@ import { cloneDeep } from 'lodash';
 import { catchError, Subscription, tap, throwError } from 'rxjs';
 import Chart from 'chart.js/auto';
 
-import { ApiService } from 'src/app/core/services/api/api.service';
-import { AuthService } from 'src/app/core/services/auth/auth.service';
-import { LocalStorageService } from 'src/app/core/services/local-storage/local-storage.service';
-import { ToastService } from 'src/app/core/services/toast/toast.service';
-import { SerializerService } from 'src/app/core/services/serializer/serializer.service';
-import { SettingsService } from 'src/app/core/services/settings/settings.service';
+import { ApiService } from '@core/services/api/api.service';
+import { AuthService } from '@core/services/auth/auth.service';
+import { LocalStorageService } from '@core/services/local-storage/local-storage.service';
+import { ToastService } from '@core/services/toast/toast.service';
+import { SerializerService } from '@core/services/serializer/serializer.service';
+import { SettingsService } from '@core/services/settings/settings.service';
 
-import { DialogAction } from 'src/app/core/enums/dialog-action/dialog.action.enum';
+import { DialogAction } from '@core/enums/dialog-action/dialog.action.enum';
 
-import { IChartDataSetPoint } from 'src/app/core/interfaces/IChartDataSetPoint';
-import { ITableHeader } from 'src/app/core/interfaces/ITableHeader';
+import { IChartDataSetPoint } from '@core/interfaces/IChartDataSetPoint';
+import { ITableHeader } from '@core/interfaces/ITableHeader';
 
-import { ISerializedInvoice, Invoice } from 'src/app/core/models/invoice/invoice.model';
+import { ISerializedInvoice, Invoice } from '@core/models/invoice/invoice.model';
 
-import { InvoiceDialogComponent, InvoiceDialogData } from './invoice-dialog/invoice-dialog.component';
+import { InvoiceDialogComponent, InvoiceDialogData } from '@pages/invoices/invoice-dialog/invoice-dialog.component';
 
 interface IInvoiceChartDataSetPoint extends IChartDataSetPoint {
   x: number;

@@ -5,13 +5,13 @@ import { FormsModule } from '@angular/forms';
 import { NgxPaginationModule } from 'ngx-pagination';
 import { TranslateModule, TranslateService } from '@ngx-translate/core';
 
-import { AuthService } from 'src/app/core/services/auth/auth.service';
-import { ToastService } from 'src/app/core/services/toast/toast.service';
-import { SerializerService } from 'src/app/core/services/serializer/serializer.service';
-import { SettingsService } from 'src/app/core/services/settings/settings.service';
+import { AuthService } from '@core/services/auth/auth.service';
+import { ToastService } from '@core/services/toast/toast.service';
+import { SerializerService } from '@core/services/serializer/serializer.service';
+import { SettingsService } from '@core/services/settings/settings.service';
 
-import { PageTitleComponent } from 'src/app/core/components/page-title/page-title.component';
-import { PaginationComponent } from 'src/app/core/components/pagination/pagination.component';
+import { PageTitleComponent } from '@core/components/page-title/page-title.component';
+import { PaginationComponent } from '@core/components/pagination/pagination.component';
 
 import { InvoicesComponent } from './invoices.component';
 

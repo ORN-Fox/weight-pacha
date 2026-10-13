@@ -5,10 +5,10 @@ import { provideHttpClientTesting } from '@angular/common/http/testing';
 import { MAT_DIALOG_DATA, MatDialogModule, MatDialogRef } from '@angular/material/dialog';
 import { TranslateModule } from '@ngx-translate/core';
 
-import { CalendarEvent } from 'src/app/core/models/calendar-event/calendar-event.model';
+import { CalendarEvent } from '@core/models/calendar-event/calendar-event.model';
 
-import { ActionButtonComponent } from 'src/app/core/components/action-button/action-button.component';
-import { FormErrorComponent } from 'src/app/core/components/form-error/form-error.component';
+import { ActionButtonComponent } from '@core/components/action-button/action-button.component';
+import { FormErrorComponent } from '@core/components/form-error/form-error.component';
 
 import { CalendarEventDialogComponent } from './calendar-event-dialog.component';
 

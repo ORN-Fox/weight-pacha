@@ -1,7 +1,7 @@
 import { clone } from 'lodash';
 import { v4 as uuidv4 } from 'uuid';
 
-import { ISerializeModel, SerializeModel } from '../serialize.model';
+import { ISerializeModel, SerializeModel } from '@core/models/serialize.model';
 
 export interface ISerializedNote extends ISerializeModel {
     name: string;

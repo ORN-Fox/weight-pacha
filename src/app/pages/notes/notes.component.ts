@@ -7,13 +7,13 @@ import { catchError, tap } from 'rxjs/operators';
 import { Subscription, throwError } from 'rxjs';
 import moment from 'moment';
 
-import { ApiService } from 'src/app/core/services/api/api.service';
-import { AuthService } from 'src/app/core/services/auth/auth.service';
-import { LocalStorageService } from 'src/app/core/services/local-storage/local-storage.service';
-import { SerializerService } from 'src/app/core/services/serializer/serializer.service';
-import { ToastService } from 'src/app/core/services/toast/toast.service';
+import { ApiService } from '@core/services/api/api.service';
+import { AuthService } from '@core/services/auth/auth.service';
+import { LocalStorageService } from '@core/services/local-storage/local-storage.service';
+import { SerializerService } from '@core/services/serializer/serializer.service';
+import { ToastService } from '@core/services/toast/toast.service';
 
-import { ISerializedNote, Note } from 'src/app/core/models/note/note.model';
+import { ISerializedNote, Note } from '@core/models/note/note.model';
 
 @Component({
   selector: 'app-notes',

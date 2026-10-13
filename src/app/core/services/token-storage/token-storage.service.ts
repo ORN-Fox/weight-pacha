@@ -1,6 +1,6 @@
 import { inject, Injectable } from '@angular/core';
 
-import { LocalStorageService } from '../local-storage/local-storage.service';
+import { LocalStorageService } from '@core/services/local-storage/local-storage.service';
 
 @Injectable({
     providedIn: 'root'

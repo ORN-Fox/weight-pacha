@@ -4,19 +4,19 @@ import { TranslateService } from '@ngx-translate/core';
 import { catchError, Subscription, tap, throwError } from 'rxjs';
 import { cloneDeep } from 'lodash';
 
-import { ApiService } from 'src/app/core/services/api/api.service';
-import { AuthService } from 'src/app/core/services/auth/auth.service';
-import { ToastService } from 'src/app/core/services/toast/toast.service';
-import { SerializerService } from 'src/app/core/services/serializer/serializer.service';
-import { SettingsService } from 'src/app/core/services/settings/settings.service';
+import { ApiService } from '@core/services/api/api.service';
+import { AuthService } from '@core/services/auth/auth.service';
+import { ToastService } from '@core/services/toast/toast.service';
+import { SerializerService } from '@core/services/serializer/serializer.service';
+import { SettingsService } from '@core/services/settings/settings.service';
 
-import { DialogAction } from 'src/app/core/enums/dialog-action/dialog.action.enum';
+import { DialogAction } from '@core/enums/dialog-action/dialog.action.enum';
 
-import { ITableHeader } from 'src/app/core/interfaces/ITableHeader';
+import { ITableHeader } from '@core/interfaces/ITableHeader';
 
-import { ISerializedWormable, Wormable } from 'src/app/core/models/wormable/wormable.model';
+import { ISerializedWormable, Wormable } from '@core/models/wormable/wormable.model';
 
-import { WormableDialogComponent } from './wormable-dialog/wormable-dialog.component';
+import { WormableDialogComponent } from '@pages/wormables/wormable-dialog/wormable-dialog.component';
 
 
 @Component({

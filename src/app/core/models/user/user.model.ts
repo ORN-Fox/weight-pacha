@@ -1,6 +1,6 @@
-import { ISerializeModel, SerializeModel } from '../serialize.model';
-import { ISerializedPetRecord, PetRecord } from '../pet-record/pet-record.model';
-import { ISerializedUserSettings, UserSettings } from '../user-settings/user-settings.model';
+import { ISerializeModel, SerializeModel } from '@core/models/serialize.model';
+import { ISerializedPetRecord, PetRecord } from '@core/models/pet-record/pet-record.model';
+import { ISerializedUserSettings, UserSettings } from '@core/models/user-settings/user-settings.model';
 
 export interface ISerializedUser extends ISerializeModel {
     username: string;

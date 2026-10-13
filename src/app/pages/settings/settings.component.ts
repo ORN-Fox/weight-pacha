@@ -4,12 +4,12 @@ import flatpickr from 'flatpickr';
 import { english } from "flatpickr/dist/l10n/default.js"
 import { French } from "flatpickr/dist/l10n/fr.js";
 
-import { AuthService } from 'src/app/core/services/auth/auth.service';
-import { SettingsService } from 'src/app/core/services/settings/settings.service';
+import { AuthService } from '@core/services/auth/auth.service';
+import { SettingsService } from '@core/services/settings/settings.service';
 
-import { UnitType } from 'src/app/core/enums/unit-type/unit-type.enum';
+import { UnitType } from '@core/enums/unit-type/unit-type.enum';
 
-import { UserSettings } from 'src/app/core/models/user-settings/user-settings.model';
+import { UserSettings } from '@core/models/user-settings/user-settings.model';
 
 @Component({
   selector: 'app-settings',

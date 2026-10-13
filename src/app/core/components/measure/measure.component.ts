@@ -4,12 +4,12 @@ import { TranslateService } from '@ngx-translate/core';
 import flatpickr from 'flatpickr';
 import moment from 'moment';
 
-import { DateService } from '../../services/date/date.service';
-import { SettingsService } from '../../services/settings/settings.service';
+import { DateService } from '@core/services/date/date.service';
+import { SettingsService } from '@core/services/settings/settings.service';
 
-import { IInputElementWithFlatpickr } from '../../interfaces/IInputElementWithFlatpickr';
+import { IInputElementWithFlatpickr } from '@core/interfaces/IInputElementWithFlatpickr';
 
-import { Measure } from '../../models/measure/measure.model';
+import { Measure } from '@core/models/measure/measure.model';
 
 export interface IMeasureDiff {
   value: string;

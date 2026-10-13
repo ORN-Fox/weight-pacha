@@ -1,6 +1,6 @@
 import { Component, EventEmitter, inject, Input, OnInit, Output, ChangeDetectionStrategy } from '@angular/core';
 
-import { SettingsService } from '../../services/settings/settings.service';
+import { SettingsService } from '@core/services/settings/settings.service';
 
 @Component({
   selector: 'app-pagination',

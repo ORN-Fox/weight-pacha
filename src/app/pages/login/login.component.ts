@@ -2,7 +2,7 @@ import { Component, inject, OnDestroy, ChangeDetectionStrategy } from '@angular/
 import { FormBuilder, FormGroup, Validators } from '@angular/forms';
 import { Subscription } from 'rxjs';
 
-import { AuthService, LoginFormData } from 'src/app/core/services/auth/auth.service';
+import { AuthService, LoginFormData } from '@core/services/auth/auth.service';
 
 @Component({
   selector: 'app-login',

@@ -2,10 +2,10 @@ import { inject, Injectable } from '@angular/core';
 import { BehaviorSubject, catchError, tap, throwError } from 'rxjs';
 import { TranslateService } from '@ngx-translate/core';
 
-import { ApiService } from '../api/api.service';
-import { ToastService } from '../toast/toast.service';
+import { ApiService } from '@core/services/api/api.service';
+import { ToastService } from '@core/services/toast/toast.service';
 
-import { UserSettings } from '../../models/user-settings/user-settings.model';
+import { UserSettings } from '@core/models/user-settings/user-settings.model';
 
 @Injectable({
     providedIn: 'root'

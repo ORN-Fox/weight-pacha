@@ -4,11 +4,11 @@ import { provideHttpClientTesting } from '@angular/common/http/testing';
 import { RouterTestingModule } from '@angular/router/testing';
 import { TranslateModule, TranslateService } from '@ngx-translate/core';
 
-import { LocalStorageService } from './core/services/local-storage/local-storage.service';
-import { SettingsService } from './core/services/settings/settings.service';
+import { LocalStorageService } from '@core/services/local-storage/local-storage.service';
+import { SettingsService } from '@core/services/settings/settings.service';
 
 import { AppComponent } from './app.component';
-import { NavbarComponent } from './core/components/navbar/navbar.component';
+import { NavbarComponent } from '@core/components/navbar/navbar.component';
 
 describe('AppComponent', () => {
   beforeEach(() => TestBed.configureTestingModule({
