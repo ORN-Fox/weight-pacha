@@ -1,5 +1,7 @@
 import { Component, EventEmitter, inject, Input, OnInit, Output, ChangeDetectionStrategy } from '@angular/core';
+import { Subscription } from 'rxjs';
 
+import { AuthService } from '@core/services/auth/auth.service';
 import { SettingsService } from '@core/services/settings/settings.service';
 
 @Component({
@@ -11,6 +13,7 @@ import { SettingsService } from '@core/services/settings/settings.service';
 })
 export class PaginationComponent implements OnInit {
 
+  readonly authService = inject(AuthService);
   readonly settingsService = inject(SettingsService);
 
   @Input() page: number;
@@ -21,13 +24,21 @@ export class PaginationComponent implements OnInit {
   itemsPerPages: number[] = [10, 25, 50];
   itemsPerPage: number;
 
-  constructor() {    
-    this.itemsPerPage = this.settingsService.currentSettings.itemsPerPage || this.itemsPerPages[0];
-  }
+  settingsServiceSub: Subscription;
+
+  constructor() {}
 
   ngOnInit() {
+    this.settingsServiceSub = this.settingsService.settings$.subscribe((settings) => {
+      this.itemsPerPage = settings.itemsPerPage ?? this.itemsPerPages[0];
+      this.onItemsPerPageChange(this.itemsPerPage);
+    });
+
     this.onPageChange(this.page);
-    this.onItemsPerPageChange(this.itemsPerPage);
+  }
+  
+  ngOnDestroy() {
+    this.settingsServiceSub?.unsubscribe();
   }
 
   onPageChange(page: number = 1) {
@@ -39,6 +50,10 @@ export class PaginationComponent implements OnInit {
     this.itemsPerPage = itemsPerPage;
     this.itemsPerPageChange.emit(itemsPerPage);
     this.onPageChange(1);
+
+    if (itemsPerPage != this.settingsService.currentSettings.itemsPerPage) {
+      this.settingsService.updateSettings(this.authService.userValue.id, { itemsPerPage: itemsPerPage });
+    }
   }
 
 }
